@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mithium – APBP Debate Timer | Privacy Policy</title>
+    <meta
+      name="description"
+      content="Privacy Policy for APBP Debate Timer, a Mithium product. Learn how the app handles data and protects your privacy."
+    />
+    <style>
+      :root {
+        --bg: #020617;
+        --bg-soft: #020617;
+        --card: #020617;
+        --card-inner: #020617;
+        --accent: #1e40af;
+        --accent-soft: #0ea5e91a;
+        --accent-strong: #7c3aed;
+        --text: #f9fafb;
+        --text-muted: #cbd5f5;
+        --border-subtle: #1e293b;
+        --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.8);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        font-family:
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "SF Pro Text",
+          "Inter",
+          sans-serif;
+        background:
+          radial-gradient(circle at top left, #1e40af 0, #020617 55%),
+          radial-gradient(circle at bottom right, #7c3aed 0, #020617 55%);
+        color: var(--text);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: stretch;
+        justify-content: center;
+        padding: 32px 16px;
+      }
+
+      .page-shell {
+        width: 100%;
+        max-width: 960px;
+        margin: auto;
+      }
+
+      .hero {
+        text-align: center;
+        margin-bottom: 24px;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: rgba(15, 23, 42, 0.75);
+        border: 1px solid rgba(148, 163, 184, 0.35);
+        color: var(--text-muted);
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .badge-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 999px;
+        background: linear-gradient(
+          135deg,
+          var(--accent),
+          var(--accent-strong)
+        );
+      }
+
+      h1 {
+        margin: 18px 0 8px;
+        font-size: clamp(28px, 4vw, 36px);
+        letter-spacing: -0.03em;
+      }
+
+      .subtitle {
+        margin: 0 auto;
+        max-width: 560px;
+        font-size: 14px;
+        color: var(--text-muted);
+      }
+
+      .card {
+        margin-top: 28px;
+        background:
+          radial-gradient(
+            circle at top left,
+            rgba(148, 163, 255, 0.08),
+            transparent 60%
+          ),
+          radial-gradient(
+            circle at bottom right,
+            rgba(94, 234, 212, 0.08),
+            transparent 55%
+          ),
+          rgba(15, 23, 42, 0.96);
+        border-radius: 24px;
+        border: 1px solid rgba(148, 163, 184, 0.45);
+        box-shadow: var(--shadow-soft);
+        overflow: hidden;
+        backdrop-filter: blur(18px);
+      }
+
+      .card-header {
+        padding: 18px 22px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        border-bottom: 1px solid rgba(30, 64, 175, 0.45);
+        background: linear-gradient(
+          135deg,
+          rgba(30, 64, 175, 0.2),
+          rgba(15, 23, 42, 0.9)
+        );
+      }
+
+      .app-meta {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+      }
+
+      .app-name {
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: #e5e7eb;
+      }
+
+      .app-company {
+        font-size: 12px;
+        color: var(--text-muted);
+      }
+
+      .effective-date {
+        font-size: 12px;
+        padding: 4px 10px;
+        border-radius: 999px;
+        border: 1px solid rgba(148, 163, 184, 0.6);
+        background: rgba(15, 23, 42, 0.9);
+        color: var(--text-muted);
+        white-space: nowrap;
+      }
+
+      .card-body {
+        padding: 22px 22px 24px;
+      }
+
+      .notice {
+        padding: 12px 14px;
+        border-radius: 14px;
+        background: rgba(15, 23, 42, 0.9);
+        border: 1px solid rgba(148, 163, 184, 0.5);
+        font-size: 13px;
+        color: var(--text-muted);
+        margin-bottom: 20px;
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+      }
+
+      .notice-icon {
+        width: 18px;
+        height: 18px;
+        border-radius: 999px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--accent-soft);
+        color: #e5e7eb;
+        font-size: 11px;
+        flex-shrink: 0;
+      }
+
+      h2 {
+        font-size: 18px;
+        margin: 20px 0 8px;
+      }
+
+      h3 {
+        font-size: 15px;
+        margin: 16px 0 6px;
+      }
+
+      p,
+      li {
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--text-muted);
+      }
+
+      ul {
+        padding-left: 20px;
+        margin: 6px 0 10px;
+      }
+
+      a {
+        color: #93c5fd;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .footer-note {
+        margin-top: 22px;
+        font-size: 12px;
+        color: var(--text-muted);
+        border-top: 1px dashed rgba(148, 163, 184, 0.5);
+        padding-top: 14px;
+      }
+
+      @media (max-width: 640px) {
+        body {
+          padding: 24px 12px;
+        }
+
+        .card-body {
+          padding: 18px 16px 20px;
+        }
+
+        .card-header {
+          padding: 14px 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="badge">
+          <span class="badge-dot"></span>
+          <span>Privacy First Utility App</span>
+        </div>
+        <h1>APBP Debate Timer – Privacy Policy</h1>
+        <p class="subtitle">
+          Learn how Mithium handles data and protects your privacy when you use
+          the APBP Debate Timer mobile application.
+        </p>
+      </header>
+
+      <main class="card" aria-labelledby="policy-title">
+        <div class="card-header">
+          <div class="app-meta">
+            <div class="app-name">APBP Debate Timer</div>
+            <div class="app-company">A Mithium product</div>
+          </div>
+          <div class="effective-date">Effective date: 7 February 2026</div>
+        </div>
+
+        <div class="card-body">
+          <section aria-label="Introduction">
+            <div class="notice">
+              <div class="notice-icon">i</div>
+              <p>
+                This Privacy Policy explains how the APBP Debate Timer mobile
+                application (the "App"), a product of Mithium ("Mithium", "we",
+                "our", or "us"), handles information when you use it. By using
+                the App, you agree to the practices described here.
+              </p>
+            </div>
+          </section>
+
+          <section>
+            <h2 id="overview">1. Overview</h2>
+            <p>
+              APBP Debate Timer is a utility app designed to help users time
+              parliamentary debates. It focuses on local timing functionality
+              and does not require you to create an account. Our goal is to
+              minimize data collection and process only what is necessary for
+              the App to function correctly.
+            </p>
+          </section>
+
+          <section>
+            <h2 id="no-collection">2. Information We Do Not Collect</h2>
+            <p>Unless otherwise stated in this Policy, the App does not:</p>
+            <ul>
+              <li>
+                Collect your name, email address, phone number, or other contact
+                information.
+              </li>
+              <li>Require you to sign up, log in, or create an account.</li>
+              <li>Track your precise location.</li>
+              <li>Access your contacts, photos, or files.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 id="processed-info">3. Information We May Process</h2>
+            <p>The App may process the following types of information:</p>
+
+            <h3>3.1. Device and Usage Information</h3>
+            <p>
+              To ensure the App works correctly and to improve stability and
+              performance, the App or underlying platform (e.g., Apple App
+              Store, Google Play, or Expo/React Native tooling) may collect
+              limited technical information, such as:
+            </p>
+            <ul>
+              <li>
+                Device type, operating system version, and basic device
+                identifiers
+              </li>
+              <li>App version and configuration</li>
+              <li>Anonymous crash logs and performance data</li>
+            </ul>
+            <p>
+              This information is generally aggregated and does not directly
+              identify you. It is used to diagnose issues and improve the App.
+            </p>
+
+            <h3>3.2. Local App Settings</h3>
+            <p>
+              The App may store certain settings and preferences
+              <strong>locally on your device</strong>, such as:
+            </p>
+            <ul>
+              <li>Selected debate format (e.g., AP or BP)</li>
+              <li>Timer durations and configuration options</li>
+              <li>Audio, vibration, and notification preferences</li>
+            </ul>
+            <p>
+              These settings are stored on your device only and are not
+              transmitted to Mithium.
+            </p>
+
+            <h3>3.3. Notifications and Audio</h3>
+            <p>
+              If you enable notifications, vibration, or sounds for timing cues,
+              the App will use your devices notification, audio, and haptic
+              capabilities solely to deliver these features. We do not collect
+              the content of your debates or any related personal information.
+            </p>
+          </section>
+
+          <section>
+            <h2 id="third-parties">4. ThirddParty Services</h2>
+            <p>
+              The App may rely on thirddparty services and platforms, such as:
+            </p>
+            <ul>
+              <li>
+                Apple App Store / Google Play Store (for distribution and basic
+                analytics)
+              </li>
+              <li>Mobile operating system providers (Apple, Google)</li>
+              <li>
+                Frameworks and libraries used to build the App (e.g., React
+                Native / Expo)
+              </li>
+            </ul>
+            <p>
+              These third parties may independently collect and process
+              information as described in their own privacy policies. Mithium
+              does not control their data handling practices. We recommend
+              reviewing the privacy policies of your device manufacturer,
+              operating system, and app store provider to understand their data
+              practices.
+            </p>
+          </section>
+
+          <section>
+            <h2 id="use-of-info">5. How We Use Information</h2>
+            <p>
+              Where information is collected or processed, we may use it to:
+            </p>
+            <ul>
+              <li>
+                Provide and operate the timing and notification features of the
+                App
+              </li>
+              <li>Maintain and improve performance, stability, and security</li>
+              <li>Fix bugs and diagnose technical issues</li>
+              <li>Comply with legal obligations where applicable</li>
+            </ul>
+            <p>We do not sell your personal information.</p>
+          </section>
+
+          <section>
+            <h2 id="retention">6. Data Retention</h2>
+            <ul>
+              <li>
+                Locally stored settings and preferences remain on your device
+                until you delete the App or clear the Apps data from your device
+                settings.
+              </li>
+              <li>
+                Any anonymized analytics or crash data (if enabled by the
+                platform) may be retained by those thirddparty service providers
+                according to their own retention policies.
+              </li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 id="children">7. Childrens Privacy</h2>
+            <p>
+              The App is intended for use in educational and competitive debate
+              contexts and may be used by or around minors. However, the App is
+              designed to operate <strong>without</strong> collecting personal
+              information from children.
+            </p>
+            <p>
+              If you believe that the App has inadvertently collected personal
+              information about a child, please contact us so we can address the
+              issue.
+            </p>
+          </section>
+
+          <section>
+            <h2 id="international">8. International Use</h2>
+            <p>
+              If you use the App from outside your home country, your
+              information may be processed in other jurisdictions. Data
+              protection laws vary by country, and your use of the App is
+              subject to the applicable laws where you reside and/or use the
+              App.
+            </p>
+          </section>
+
+          <section>
+            <h2 id="security">9. Security</h2>
+            <p>
+              We take reasonable technical and organizational measures to help
+              protect information processed by the App. However, no method of
+              electronic transmission or storage is completely secure, and we
+              cannot guarantee absolute security.
+            </p>
+          </section>
+
+          <section>
+            <h2 id="choices">10. Your Choices</h2>
+            <ul>
+              <li>
+                You can uninstall the App at any time to stop all information
+                processing by the App on your device.
+              </li>
+              <li>
+                You can adjust notification, sound, and vibration permissions in
+                your device settings.
+              </li>
+              <li>
+                You may disable analytics or crash reporting if your device or
+                operating system provides such options.
+              </li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 id="changes">11. Changes to This Privacy Policy</h2>
+            <p>
+              We may update this Privacy Policy from time to time to reflect
+              changes in the App or applicable laws. When we make material
+              changes, we will update the "Effective date" at the top of this
+              Policy.
+            </p>
+            <p>
+              Your continued use of the App after any changes signifies your
+              acceptance of the updated Privacy Policy.
+            </p>
+          </section>
+
+          <section>
+            <h2 id="contact">12. Contact Us</h2>
+            <p>
+              If you have any questions, concerns, or requests regarding this
+              Privacy Policy or the App, you can contact Mithium at:
+            </p>
+            <p>
+              <strong>Mithium</strong><br />
+              Email:
+              <a href="mailto:support@mithium.app">support@mithium.app</a>
+              (placeholder  replace with your real support email)<br />
+              Subject line: "APBP Debate Timer  Privacy Policy"
+            </p>
+          </section>
+
+          <p class="footer-note">
+            This document is provided for general informational purposes only
+            and does not constitute legal advice. For specific legal
+            requirements (including GDPR, CCPA, COPPA, or other local
+            regulations), please consult with a qualified legal professional.
+          </p>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
